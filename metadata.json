@@ -1,0 +1,7 @@
+{
+  "name": "VoiceBridge AI",
+  "description": "An AI-powered communication assistant for individuals with speech impairments, utilizing Gemini Vision and TTS to translate intent into spoken words.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
